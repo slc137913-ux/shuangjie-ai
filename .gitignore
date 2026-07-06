@@ -1,0 +1,21 @@
+# Database
+data/sqlite/
+data/chroma/
+
+# Environment
+.env
+__pycache__/
+*.pyc
+*.pyo
+
+# Node
+node_modules/
+frontend/dist/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
